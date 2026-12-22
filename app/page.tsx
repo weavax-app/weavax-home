@@ -1,3 +1,4 @@
+import { AboutEcosystem } from '@/components/about-ecosystem'
 import { Ecosystem } from '@/components/ecosystem'
 import { Hero } from '@/components/hero'
 import { SiteFooter } from '@/components/site-footer'
@@ -10,6 +11,7 @@ export default function Page() {
       <SiteHeader />
       <main className="flex-1">
         <Hero />
+        <AboutEcosystem />
         <Ecosystem />
         <Standards />
       </main>
